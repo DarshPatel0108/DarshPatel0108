@@ -39,13 +39,13 @@ A passionate Information Technology student at G H Patel College of Engineering 
 ---
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=darsh-patel18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+![](https://github-readme-stats.vercel.app/api?username=DarshPatel0108&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=darsh-patel18&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
+![](https://github-readme-streak-stats.herokuapp.com/?user=DarshPatel0108&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=darsh-patel18&layout=compact&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=DarshPatel0108&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📈 Contribution Graph
-![](https://github-readme-activity-graph.vercel.app/graph?username=darsh-patel18&theme=tokyo-night&hide_title=true&area=true&bg_color=0d1117&color=ffffff&line=00bfff&point=ffffff)
+![](https://github-readme-activity-graph.vercel.app/graph?username=DarshPatel0108&theme=tokyo-night&hide_title=true&area=true&bg_color=0d1117&color=ffffff&line=00bfff&point=ffffff)
