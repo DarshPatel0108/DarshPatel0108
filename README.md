@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Darsh Patel
-A passionate Information Technology student at G H Patel College of Engineering and Technology with a strong focus on full-stack development and problem-solving. I have a solid foundation in the MERN stack (MongoDB, Express, React, Node.js) and am continuously expanding my expertise in backend architecture, data science, and modern software development practices. I am passionate about building scalable and efficient solutions, with a continuous drive to learn, adapt, and grow as a software engineer.
+A passionate Computer Engineering student at G H Patel College of Engineering and Technology with a strong focus on full-stack development and problem-solving. I have a solid foundation in the MERN stack (MongoDB, Express, React, Node.js) and am continuously expanding my expertise in backend architecture, data science, and modern software development practices. I am passionate about building scalable and efficient solutions, with a continuous drive to learn, adapt, and grow as a software engineer.
 
 ---
 
